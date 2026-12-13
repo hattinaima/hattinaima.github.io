@@ -1,0 +1,341 @@
+<!DOCTYPE HTML>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>Sales Performance Dashboard | Naima Hatti</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Interactive sales performance dashboard: three years of sales across 7 product lines and 19 countries, by Naima Hatti." />
+		<meta property="og:type" content="article" />
+		<meta property="og:title" content="Sales Performance Dashboard | Naima Hatti" />
+		<meta property="og:description" content="Three years of sales across 7 product lines and 19 countries, with an interactive dashboard." />
+		<meta property="og:image" content="https://hattinaima.github.io/images/og-image.jpg" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/upgrade.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header" class="alt style2">
+						<a href="index.html" class="logo"><strong>Naima</strong> <span>Hatti</span></a>
+						<nav>
+							<a class="site-nav-link" href="index.html">Home</a>
+							<a class="site-nav-link is-active" href="Projects.html">Projects</a>
+							<a class="site-nav-link" href="aboutme.html">About</a>
+							<a class="site-nav-link" href="contact.html">Contact</a>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="index.html">Home</a></li>
+							<li><a href="Projects.html">Projects</a></li>
+							<li><a href="aboutme.html">About Me</a></li>
+							<li><a href="contact.html">Contact</a></li>
+						</ul>
+					</nav>
+
+				<!-- Banner -->
+					<section id="banner" class="major">
+						<div class="inner">
+							<span class="image">
+								<img src="images/project1-tile.jpg" alt="" />
+							</span>
+							<a href="Projects.html" class="back-link">All projects</a>
+							<header class="major">
+								<h1>Sales Performance Dashboard</h1>
+							</header>
+							<div class="content">
+								<p>Excel &middot; Data Analytics &amp; Business Intelligence</p>
+								<ul class="actions">
+									<li><a href="#dashboard" class="button next scrolly">Explore the dashboard</a></li>
+								</ul>
+							</div>
+						</div>
+					</section>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Project Overview -->
+							<section id="one">
+								<div class="inner">
+									<header class="major">
+										<h2>Project Overview</h2>
+									</header>
+									<p>
+										Analyzed three years of sales data (2003–2005) across seven
+										product lines and 19 countries to identify revenue trends,
+										product performance, and recurring seasonal patterns, with
+										Classic Cars emerging as the top-performing product line.
+									</p>
+									<h3>Business Question</h3>
+									<p>
+										Which product lines and countries are driving revenue, and
+										are there recurring patterns in when sales peak? The goal is
+										to help a sales manager understand performance and better
+										plan inventory, staffing, and campaigns around periods of
+										higher demand.
+									</p>
+								</div>
+							</section>
+
+						<!-- Interactive Dashboard -->
+							<section id="dashboard">
+								<div class="inner">
+									<header class="major">
+										<h2>Interactive Dashboard</h2>
+									</header>
+									<p class="dash-intro">
+										Rebuilt from all 2,823 original order lines. Filter by year, product line or
+										country, or click any bar to drill in.
+									</p>
+
+									<div class="dash" id="sales-dash">
+										<div class="dash-filters">
+											<div class="field">
+												<span class="dash-label" id="year-label">Year</span>
+												<div class="chips" id="f-year" role="group" aria-labelledby="year-label"></div>
+											</div>
+											<div class="field">
+												<label for="f-pl">Product line</label>
+												<select id="f-pl"></select>
+											</div>
+											<div class="field">
+												<label for="f-country">Country</label>
+												<select id="f-country"></select>
+											</div>
+											<button type="button" class="button small reset" id="f-reset">Reset</button>
+										</div>
+										<p class="dash-active" id="dash-active" aria-live="polite"></p>
+
+										<div class="kpis">
+											<div class="kpi"><span class="dash-label">Revenue</span><span class="value" id="k-rev">–</span><span class="sub" id="k-rev-sub">&nbsp;</span></div>
+											<div class="kpi"><span class="dash-label">Orders</span><span class="value" id="k-orders">–</span><span class="sub" id="k-orders-sub">&nbsp;</span></div>
+											<div class="kpi"><span class="dash-label">Avg. order value</span><span class="value" id="k-aov">–</span><span class="sub" id="k-aov-sub">&nbsp;</span></div>
+											<div class="kpi"><span class="dash-label">Customers</span><span class="value" id="k-cust">–</span><span class="sub" id="k-cust-sub">&nbsp;</span></div>
+										</div>
+
+										<div class="panels">
+											<div class="panel wide">
+												<div class="panel-head">
+													<h4>Monthly revenue, one line per year</h4>
+													<p class="hint">Hover a month to compare years</p>
+												</div>
+												<ul class="legend" id="trend-legend"></ul>
+												<div class="chart-box"><canvas id="c-trend" role="img" aria-label="Monthly revenue by year"></canvas></div>
+												<button type="button" class="table-toggle" aria-controls="t-trend" aria-expanded="false">Show data table</button>
+												<div class="data-table" id="t-trend" hidden></div>
+											</div>
+											<div class="panel">
+												<div class="panel-head">
+													<h4>Revenue by product line</h4>
+													<p class="hint">Click a bar to filter</p>
+												</div>
+												<div class="chart-box tall"><canvas id="c-pl" role="img" aria-label="Revenue by product line"></canvas></div>
+												<button type="button" class="table-toggle" aria-controls="t-pl" aria-expanded="false">Show data table</button>
+												<div class="data-table" id="t-pl" hidden></div>
+											</div>
+											<div class="panel">
+												<div class="panel-head">
+													<h4>Top 10 countries by revenue</h4>
+													<p class="hint">Click a bar to filter</p>
+												</div>
+												<div class="chart-box tall"><canvas id="c-country" role="img" aria-label="Top 10 countries by revenue"></canvas></div>
+												<button type="button" class="table-toggle" aria-controls="t-country" aria-expanded="false">Show data table</button>
+												<div class="data-table" id="t-country" hidden></div>
+											</div>
+										</div>
+
+										<ul class="download-links">
+											<li><a class="button small icon solid fa-download" href="assets/data/sales_data_sample.csv" download>Download the data (CSV)</a></li>
+										</ul>
+									</div>
+
+									<details class="original-build">
+										<summary>See the original Excel build (PivotTables, PivotCharts and a year slicer)</summary>
+										<img src="images/project1-dashboard.png" alt="Original Excel dashboard showing monthly sales trends, product line performance, and country performance" loading="lazy" />
+										<p>Filtered to 2004 with the year slicer:</p>
+										<img src="images/project1-dashboard-2004.png" alt="Original Excel dashboard filtered to 2004" loading="lazy" />
+									</details>
+								</div>
+							</section>
+
+						<!-- Key Insights -->
+							<section id="five">
+								<div class="inner">
+									<header class="major">
+										<h2>Key Insights</h2>
+									</header>
+									<ul>
+										<li>
+											<strong>Top Product Line:</strong>
+											Classic Cars generated the highest total revenue among the seven
+											product lines, about $3.9M or 39% of all sales.
+										</li>
+										<li>
+											<strong>Seasonality:</strong>
+											November showed a recurring revenue spike in both 2003 and 2004,
+											suggesting an important seasonal period for sales.
+										</li>
+										<li>
+											<strong>Top Markets:</strong>
+											The USA, Spain, and France were the three highest-revenue countries
+											among the 19 countries analyzed.
+										</li>
+										<li>
+											<strong>Revenue Variation:</strong>
+											Monthly revenue varied considerably throughout the period, with
+											significant differences between peak and low-performing months.
+										</li>
+										<li>
+											<strong>Data Limitation:</strong>
+											The 2005 data is only available through May, so a full-year comparison
+											with 2003 and 2004 would not be appropriate.
+										</li>
+									</ul>
+								</div>
+							</section>
+
+						<!-- Dataset & Preparation -->
+							<section id="two">
+								<div class="inner">
+									<header class="major">
+										<h2>Dataset &amp; Preparation</h2>
+									</header>
+									<p><strong>Source:</strong> Kaggle, Sample Sales Data</p>
+									<p><strong>Period:</strong> January 2003 – May 2005</p>
+									<p><strong>Geography:</strong> 19 countries</p>
+									<p><strong>Product lines:</strong> 7</p>
+									<p><strong>Records:</strong> 2,823 order lines (307 orders, 92 customers)</p>
+									<p>
+										The dataset was prepared by selecting the relevant fields for
+										the analysis, including order date, product line, sales, and
+										country. Date formatting and key metric fields were checked
+										before creating the analysis.
+									</p>
+								</div>
+							</section>
+
+						<!-- Tools & Approach -->
+							<section id="three">
+								<div class="inner">
+									<header class="major">
+										<h2>Tools &amp; Approach</h2>
+									</header>
+									<p>
+										Built in Microsoft Excel using PivotTables, PivotCharts, and
+										slicers to explore sales performance across time, product
+										lines, and countries. Date formatting and key metric fields
+										were checked before analysis.
+									</p>
+								</div>
+							</section>
+
+						<!-- SAP & Analytics Connection -->
+							<section id="six">
+								<div class="inner">
+									<header class="major">
+										<h2>SAP &amp; Analytics Connection</h2>
+									</header>
+									<p>
+										This project uses a static dataset rather than live enterprise
+										data. In an SAP environment, similar sales analysis could be
+										performed using relevant sales and order data from SAP, with
+										the results presented through an analytics solution such as
+										SAP Analytics Cloud.
+									</p>
+									<p>
+										This could allow decision-makers to monitor performance and
+										investigate questions such as which product lines performed
+										best during a specific period.
+									</p>
+								</div>
+							</section>
+
+						<!-- Reflection -->
+							<section id="seven">
+								<div class="inner">
+									<header class="major">
+										<h2>Reflection</h2>
+									</header>
+									<p>
+										One of the most useful parts of this project was learning how
+										to structure a dataset around specific business questions
+										rather than simply looking at individual numbers. Building
+										the PivotTables, charts, and slicers also helped me understand
+										how different views of the same data can reveal different
+										patterns.
+									</p>
+								</div>
+							</section>
+
+						<!-- Next Steps -->
+							<section id="eight">
+								<div class="inner">
+									<header class="major">
+										<h2>Next Steps</h2>
+									</header>
+									<p>
+										A future step would be to recreate this analysis in SAP
+										Analytics Cloud to further develop my practical experience
+										with SAP's analytics environment.
+									</p>
+								</div>
+							</section>
+
+						<!-- Project pager -->
+							<section id="more">
+								<div class="inner">
+									<nav class="project-pager" aria-label="More projects">
+										<a href="Projects.html" class="prev"><small>&larr; Back to</small><strong>All projects</strong></a>
+										<a href="project2.html" class="next"><small>Next project &rarr;</small><strong>Customer Segmentation (RFM)</strong></a>
+									</nav>
+								</div>
+							</section>
+
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<div class="inner">
+							<ul class="icons">
+								<li><a href="mailto:hattinaima2@gmail.com" class="icon solid alt fa-envelope"><span class="label">Email</span></a></li>
+								<li><a href="https://github.com/hattinaima" class="icon brands alt fa-github" target="_blank" rel="noopener"><span class="label">GitHub</span></a></li>
+								<li><a href="https://www.linkedin.com/in/naima-hatti-028512196/" class="icon brands alt fa-linkedin-in" target="_blank" rel="noopener"><span class="label">LinkedIn</span></a></li>
+							</ul>
+							<ul class="copyright">
+								<li>&copy; Naima Hatti</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
+							</ul>
+						</div>
+					</footer>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+			<script src="assets/js/chart.umd.min.js"></script>
+			<script src="assets/data/sales-data.js"></script>
+			<script src="assets/js/dash-common.js"></script>
+			<script src="assets/js/dashboard-sales.js"></script>
+
+	</body>
+</html>

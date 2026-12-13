@@ -1,0 +1,93 @@
+CUSTOMERNAME,recency_days,frequency,monetary,recency_score,frequency_score,monetary_score,total_score,customer_segment
+"Euro Shopping Channel",0,26,912294.1100000006,1,1,1,3,Champion
+"Mini Gifts Distributors Ltd.",2,17,654858.0600000003,1,1,1,3,Champion
+"La Rochelle Gifts",0,4,180124.9,1,1,1,3,Champion
+"Reims Collectables",62,5,135042.94,1,1,1,3,Champion
+"The Sharp Gifts Warehouse",39,4,160010.27,1,1,1,3,Champion
+"Diecast Classics Inc.",1,4,122138.14,1,1,1,3,Champion
+"Souveniers And Things Co.",2,4,151570.98000000004,1,1,1,3,Champion
+"Salzburg Collectables",14,4,149798.63,1,1,1,3,Champion
+"Danish Wholesale Imports",46,5,145041.60000000003,1,1,1,3,Champion
+"Australian Collectors, Co.",183,5,200995.41000000003,2,1,1,4,Champion
+"Muscle Machine Inc",181,4,197736.93999999997,2,1,1,4,Champion
+"Dragon Souveniers, Ltd.",90,5,172989.68000000002,2,1,1,4,Champion
+"Anna's Decorations, Ltd",83,4,153996.12999999998,2,1,1,4,Champion
+"Corporate Gift Ideas Co.",97,4,149882.49999999997,2,1,1,4,Champion
+"Technics Stores Inc.",146,4,120783.06999999999,2,1,1,4,Champion
+"Handji Gifts& Co",38,4,115498.73000000001,1,1,2,4,Champion
+"Tokyo Collectables, Ltd",39,4,120562.74000000002,1,1,2,4,Champion
+"L'ordine Souveniers",21,3,142601.33000000002,1,3,1,5,Loyal
+"Scandinavian Gift Ideas",89,3,134259.32999999996,2,2,1,5,Loyal
+"Land of Toys Inc.",197,4,164069.43999999997,3,1,1,5,Loyal
+"UK Collectables, Ltd.",53,3,118008.26999999997,1,2,2,5,Loyal
+Gifts4AllAges.com,25,3,83209.87999999998,1,1,3,5,Loyal
+"Gift Depot Inc.",26,3,101894.79000000001,1,2,2,5,Loyal
+"Auto Canal Petit",54,3,93170.65999999999,1,2,2,5,Loyal
+"Mini Creations Ltd.",144,3,108951.12999999999,2,2,2,6,Loyal
+Toys4GrownUps.com,139,3,104561.95999999999,2,2,2,6,Loyal
+"Oulu Toy Supplies, Inc.",120,3,104370.37999999999,2,2,2,6,Loyal
+"Toys of Finland, Co.",111,3,111250.37999999999,2,2,2,6,Loyal
+"Baane Mini Imports",207,4,116599.18999999997,3,1,2,6,Loyal
+FunGiftIdeas.com,89,3,98923.73,2,2,2,6,Loyal
+"Tekni Collectables Inc.",58,3,83228.18999999999,1,2,3,6,Loyal
+"Suominen Souveniers",145,3,113961.15000000001,2,2,2,6,Loyal
+"Stylish Desk Decors, Co.",179,3,88804.49999999999,2,2,2,6,Loyal
+"Quebec Home Shopping Network",30,3,74204.79,1,2,3,6,Loyal
+"Mini Caravy",47,3,80438.48000000001,1,2,3,6,Loyal
+"Lyon Souveniers",75,3,78570.34,1,2,3,6,Loyal
+"Alpha Cognac",64,3,70488.43999999999,1,2,3,6,Loyal
+"Rovelli Gifts",200,3,137955.71999999997,3,3,1,7,Loyal
+"Online Diecast Creations Co.",208,3,131685.3,3,3,1,7,Loyal
+"Corrida Auto Replicas, Ltd",211,3,120615.28,3,3,1,7,Loyal
+"Collectables For Less Inc.",131,3,81577.98000000001,2,2,3,7,Loyal
+"Signal Gift Stores",183,3,82751.08000000002,2,2,3,7,Loyal
+"Blauer See Auto, Co.",207,4,85171.59000000001,3,1,3,7,Loyal
+"Volvo Model Replicas, Co",193,4,75754.88,3,1,3,7,Loyal
+"Petit Auto",1,3,74972.52,1,3,3,7,Loyal
+"Marseille Mini Autos",145,3,74936.14,2,2,3,7,Loyal
+"AV Stores, Co.",195,3,157807.80999999994,3,3,1,7,Loyal
+"Royale Belge",141,4,33440.1,2,1,4,7,Loyal
+"Saveley & Henriot, Co.",455,3,142874.25000000003,4,3,1,8,"At Risk"
+"La Corne D'abondance, Co.",192,3,97203.68,3,3,2,8,"At Risk"
+"Heintze Collectables",221,2,100595.55000000002,3,3,2,8,"At Risk"
+"Vitachrome Inc.",207,3,88041.26000000001,3,3,2,8,"At Risk"
+"Cruz & Sons Co.",196,3,94015.73,3,3,2,8,"At Risk"
+"Australian Collectables, Ltd",22,3,64591.46,1,3,4,8,"At Risk"
+"Australian Gift Network, Co",118,3,59469.119999999995,2,2,4,8,"At Risk"
+"Gift Ideas Corp.",178,3,57294.42,2,2,4,8,"At Risk"
+"Mini Auto Werke",82,3,52263.9,2,2,4,8,"At Risk"
+"Toms Spezialitten, Ltd",227,2,100306.58,3,3,2,8,"At Risk"
+"Auto-Moto Classics Inc.",179,3,26479.260000000002,2,2,4,8,"At Risk"
+"Classic Legends Inc.",191,3,77795.2,3,3,3,9,"At Risk"
+"Boards & Toys Co.",112,2,9129.35,2,3,4,9,"At Risk"
+"Herkku Gifts",270,3,111640.28000000001,4,3,2,9,"At Risk"
+"Canadian Gift Exchange Network",221,2,75238.92,3,3,3,9,"At Risk"
+"Mini Classics",228,2,85555.98999999999,3,3,3,9,"At Risk"
+"Motor Mint Distributors Inc.",195,3,83682.15999999999,3,3,3,9,"At Risk"
+"Mini Wheels Co.",194,3,74476.18,3,3,3,9,"At Risk"
+"Enaco Distributors",188,3,78411.86000000002,3,3,3,9,"At Risk"
+"Collectable Mini Designs Co.",460,2,87489.22999999998,4,4,2,10,"At Risk"
+"Amica Models & Co.",264,2,94117.26000000001,4,4,2,10,"At Risk"
+"Classic Gift Ideas, Inc",229,2,67506.97,3,3,4,10,"At Risk"
+"Marta's Replicas Co.",230,2,103080.38,4,4,2,10,"At Risk"
+"Vida Sport, Ltd",274,2,117713.56000000001,4,4,2,10,"At Risk"
+giftsbymail.co.uk,211,2,78240.83999999998,3,4,3,10,"At Risk"
+"Atelier graphique",187,3,24179.96,3,3,4,10,"At Risk"
+"Diecast Collectables",400,2,70859.78,4,4,3,11,Lost
+"Super Scale Inc.",392,2,79472.06999999999,4,4,3,11,Lost
+"Norway Gifts By Mail, Co.",283,2,79224.23,4,4,3,11,Lost
+"Royal Canadian Collectables, Ltd.",284,2,74634.85,4,4,3,11,Lost
+"Microscale Inc.",209,2,33144.92999999999,3,4,4,11,Lost
+"Osaka Souveniers Co.",413,2,67605.07,4,4,4,12,Lost
+"Auto Assoc. & Cie.",232,2,64834.32,4,4,4,12,Lost
+"Clover Collections, Co.",257,2,57756.43,4,4,4,12,Lost
+"Online Mini Collectables",263,2,57197.959999999985,4,4,4,12,Lost
+"Iberia Gift Imports, Corp.",237,2,54723.62000000001,4,4,4,12,Lost
+"Daedalus Designs Imports",465,2,69052.41000000002,4,4,4,12,Lost
+"CAF Imports",438,2,49642.05,4,4,4,12,Lost
+"Men 'R' US Retailers, Ltd.",508,2,48048.46,4,4,4,12,Lost
+"West Coast Collectables Co.",488,2,46084.64,4,4,4,12,Lost
+"Cambridge Collectables Co.",388,2,36163.62,4,4,4,12,Lost
+"Double Decker Gift Stores, Ltd",495,2,36019.04,4,4,4,12,Lost
+"Bavarian Collectables Imports, Co.",258,1,34993.920000000006,4,4,4,12,Lost
+"Signal Collectibles Ltd.",476,2,50218.509999999995,4,4,4,12,Lost
